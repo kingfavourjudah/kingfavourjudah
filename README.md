@@ -9,7 +9,7 @@ This project showcases my work and experience as a **Blockchain Consultant** and
 ## Live Portfolio
 
 Visit the live site here:  
-👉 [https://my-tech-portfolio-three.vercel.app](https://my-tech-portfolio-three.vercel.app/)
+👉 [https://kingfavourjudah.vercel.app](https://kingfavourjudah.vercel.app/)
 
 ## About Me
 
