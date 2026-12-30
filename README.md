@@ -8,19 +8,6 @@ Anambra, Nigeria, and work remotely with teams around the world.
 
 Live portfolio: [kingfavourjudah.vercel.app](https://kingfavourjudah.vercel.app/)
 
-## Security Research and Auditing
-
-- **Founder and Security Researcher, [Deep Guard](https://deepguard.xyz).** A smart contract
-  audit and blockchain security firm offering security reviews, threat modeling and
-  remediation support for Solana and EVM protocols.
-- **Smart Contract Auditor, Nu10 LLC (2022 to 2023).** Alongside my role as Senior Solution
-  Architect and Rust Engineer, I audited the smart contracts of Nu10 products and clients,
-  including Nivapay, SPQ, Sportiqo, Views (V-Spot), IBBA Rewards, SunContract NFT and Sport
-  Faction.
-
-The full list of audits, with dates, scope and findings by severity, is in
-[smart-contract-audits](https://github.com/kingfavourjudah/smart-contract-audits).
-
 ## Blockchain Engineering and Software Architecture
 
 - **CEO, Havilah Blockchain Studios (2022 to present).** I lead the architecture and
@@ -44,6 +31,19 @@ The full list of audits, with dates, scope and findings by severity, is in
   [AgroFlow](https://agroflow-xi.vercel.app/) (agricultural management),
   [Eliezer Suite](https://eliezersuite.netlify.app) (business operations) and
   [Kingly Delights](https://kinglydelights.com).
+
+## Security Research and Auditing
+
+- **Founder and Security Researcher, [Deep Guard](https://deepguard.xyz).** A smart contract
+  audit and blockchain security firm offering security reviews, threat modeling and
+  remediation support for Solana and EVM protocols.
+- **Smart Contract Auditor, Nu10 LLC (2022 to 2023).** Alongside my role as Senior Solution
+  Architect and Rust Engineer, I audited the smart contracts of Nu10 products and clients,
+  including Nivapay, SPQ, Sportiqo, Views (V-Spot), IBBA Rewards, SunContract NFT and Sport
+  Faction.
+
+The full list of audits, with dates, scope and findings by severity, is in
+[smart-contract-audits](https://github.com/kingfavourjudah/smart-contract-audits).
 
 ## Stellar Contributor
 
