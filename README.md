@@ -21,6 +21,30 @@ Live portfolio: [kingfavourjudah.vercel.app](https://kingfavourjudah.vercel.app/
 The full list of audits, with dates, scope and findings by severity, is in
 [smart-contract-audits](https://github.com/kingfavourjudah/smart-contract-audits).
 
+## Blockchain Engineering and Software Architecture
+
+- **CEO, Havilah Blockchain Studios (2022 to present).** I lead the architecture and
+  delivery of full-stack Web3 products: trading exchanges, staking and yield contracts,
+  on-platform and self-custodial wallets, decentralized identity and gaming. The work spans
+  React frontends, Node.js and Elixir backends, and Rust and Solidity smart contracts.
+- **Founder, Rehoboth Finance (2023 to present).** I built peer-to-peer crypto payment
+  infrastructure for Africa, with a React frontend, a Node.js backend, and on-ramp and
+  off-ramp systems for buying and selling crypto.
+- **Senior Solution Architect and Rust Engineer, Nu10 LLC (2022 to 2023).** I led the
+  full-stack architecture of Sport Faction, Nivapay, SunContract and Merkle-tree NFTs,
+  covering frontend interfaces, backend APIs and smart contract layers, working with
+  stakeholders across several countries.
+- **Co-founder and CTO, Maringo App (2022 to 2023).** I hired and led the engineering team
+  for a Web3 social media app, and architected and shipped its blockchain features.
+- **Senior Blockchain Developer, Simple Studios (2021 to 2022).** I developed and deployed
+  EVM smart contracts, integrated them into existing full-stack systems, and ran code
+  reviews.
+- **Founder, Havilah Academy (2023 to present).** A Web3 education platform for Africans.
+- **Selected products:** [Heirtrust](https://heirtrust.com) (digital estate and inheritance),
+  [AgroFlow](https://agroflow-xi.vercel.app/) (agricultural management),
+  [Eliezer Suite](https://eliezersuite.netlify.app) (business operations) and
+  [Kingly Delights](https://kinglydelights.com).
+
 ## Stellar Contributor
 
 - **Draft SEP: Context Strings for Post-Quantum Soroban Authorization Signatures.**
@@ -44,15 +68,6 @@ The full list of audits, with dates, scope and findings by severity, is in
   [Submissions repository](https://github.com/PlotSenseAICommunity/PlotSenseAI-Hackathon-Submissions).
 - **Participant.** My hackathon builds are listed on my
   [DoraHacks profile](https://dorahacks.io/builder/kingfavour).
-
-## Experience
-
-- **CEO, Havilah Blockchain Studios** (2022 to present): trading exchanges, staking
-  contracts, self-custodial wallets, decentralized identity and gaming.
-- **Founder, Rehoboth Finance** (2023 to present): peer-to-peer crypto payments for Africa.
-- **Founder, Havilah Academy** (2023 to present): Web3 education.
-- **Senior Solution Architect, Rust Engineer and Smart Contract Auditor, Nu10 LLC**
-  (2022 to 2023).
 
 ## Tech Stack
 
